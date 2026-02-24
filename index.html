@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>False Ceiling Designer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>False Ceiling Designer</h2>
+</header>
+
+<div class="container">
+
+<div class="panel left">
+<h3>Room Details</h3>
+
+<label>Upload Room Photo</label>
+<input type="file">
+
+<label>Length (ft)</label>
+<input type="number" id="length">
+
+<label>Width (ft)</label>
+<input type="number" id="width">
+
+<button onclick="calculateArea()">Calculate</button>
+
+<p id="area">Area: 0 sq.ft</p>
+
+<h3>Ceiling Type</h3>
+<select>
+<option>PVC</option>
+<option>Gypsum</option>
+<option>RPBC</option>
+</select>
+
+<h3>Ceiling Option</h3>
+<select>
+<option>Plain</option>
+<option>Designer</option>
+</select>
+
+</div>
+
+<div class="panel right">
+
+<h3>Design Preview</h3>
+<img src="https://via.placeholder.com/300x200" id="preview">
+
+<div class="buttons">
+<button onclick="generate()">Generate</button>
+<button onclick="generate()">Next</button>
+</div>
+
+<h3>Price</h3>
+<p id="price">₹0</p>
+
+<h3>Material</h3>
+<ul id="materials"></ul>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
